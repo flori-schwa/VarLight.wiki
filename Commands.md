@@ -5,30 +5,32 @@ All commands have full Tab-completion
 
 ## Clear Command
 
-Required Permission Node: `varlight.admin.clear`  
+### **WARNING, THIS COMMAND'S INFORMATION IS OUTDATED**
 
-The `/varlight clear` command allows you to clear all custom light sources in a specified [Chunk](https://minecraft.gamepedia.com/Chunk) or [Region](https://minecraft.gamepedia.com/Region_file_format).  
-You can calculate the Chunk or Region coordinates of a Block using [Dinnerbone's Coordinate Tools](https://dinnerbone.com/minecraft/tools/coordinates/).
+~~Required Permission Node: `varlight.admin.clear`~~
 
-Because Removing Custom Light sources is a destructive Operation, you will be prompted to confirm the Action.
+~~The `/varlight clear` command allows you to clear all custom light sources in a specified [Chunk](https://minecraft.gamepedia.com/Chunk) or [Region](https://minecraft.gamepedia.com/Region_file_format).  
+You can calculate the Chunk or Region coordinates of a Block using [Dinnerbone's Coordinate Tools](https://dinnerbone.com/minecraft/tools/coordinates/).~~
 
-### Chunk Mode
+~~Because Removing Custom Light sources is a destructive Operation, you will be prompted to confirm the Action.~~
 
-Syntax: `/varlight clear chunk [<chunkX>] <chunkZ>`
+~~### Chunk Mode~~
 
-
-Examples:
- - `/varlight clear chunk`: Removes all Light sources in your Current Chunk
- - `/varlight clear chunk 0 0`: Removes all Light sources in Chunk 0, 0
-
-### Region Mode
-
-Syntax: `/varlight clear region [<regionX>] <regionZ>`
+~~Syntax: `/varlight clear chunk [<chunkX>] <chunkZ>`~~
 
 
-Examples:
- - `/varlight clear region`: Removes all Light sources in your current Region
- - `/varlight clear region -1 0`: Removes all Light sources in Region -1, 0 (Containing all Blocks from -512, 0, 0 to -1, 255, 511)
+~~Examples:~~
+- ~~`/varlight clear chunk`: Removes all Light sources in your Current Chunk~~
+- ~~`/varlight clear chunk 0 0`: Removes all Light sources in Chunk 0, 0~~
+
+~~### Region Mode~~
+
+~~Syntax: `/varlight clear region [<regionX>] <regionZ>`~~
+
+
+~~Examples:~~
+ - ~~`/varlight clear region`: Removes all Light sources in your current Region~~
+ - ~~`/varlight clear region -1 0`: Removes all Light sources in Region -1, 0 (Containing all Blocks from -512, 0, 0 to -1, 255, 511)~~
 
 ## Debug Command
 
