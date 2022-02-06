@@ -16,7 +16,9 @@ Configuration Key: `consume-lui`
 
 Accepts: Boolean value (`true` or `false`)
 
-Description: When enabled, your LUI will not be consumed while using the item (even in survival mode), Disables dropping LUI if `reclaim` is set to `true` to prevent Easy Duping.
+Default value: `true`
+
+Description: When disabled, your LUI will not be consumed while using the item (even in survival mode), Disables dropping LUI if `reclaim` is set to `true` to prevent Easy Duping.
 
 ## Autosave
 
@@ -40,7 +42,10 @@ Accepts: Boolean value (`true` or `false`)
 
 Default value: `false`
 
-Description: When set to true, the plugin will check for the `varlight.use` Permission node when the LUI is used.
+Description: When set to true, the plugin will check for permissions when performing certain actions:
+ - `varlight.use.item` permission when right or left-clicking blocks with the specified Light Update Item
+ - `varlight.use.reclaim` if `reclaim` is enabled (set to `true`) and a player breaks a custom light source block
+ - `varlight.use.reclaim` if a player places a glowing block (regardless whether or not `reclaim` is enabled)
 
 ## Whitelist and Blacklist
 
@@ -64,7 +69,7 @@ Accepts: Boolean value (`true` or `false`)
 
 Default Value: `true`
 
-Description: The Plugin uses a File format I named "NLS" to store Custom Light sources in a Nibble-Array (Similar to Mojang). If enabled, those Files will be compressed using GZIP to save storage space.
+Description: The Plugin uses a File format I named "NLS" to store Custom Light sources in a Nibble-Array (Similar to Mojang). If enabled, those Files will be compressed using GZIP to save storage space. Only useful for debugging.
 
 ## Stepsize Gamemodes
 
@@ -103,7 +108,7 @@ Accepts: Boolean value (`true` or `false`)
 Description: Controls, if debug and/or verbose logging should be enabled
 
 - Verbose logging (for now) logs when Custom Light sources are saved.
-- Debug logging (for now) logs when someone uses the LUI.
+- Debug logging is currently unused.
 
 ## Update Checking
 
