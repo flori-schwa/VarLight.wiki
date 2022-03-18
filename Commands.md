@@ -5,32 +5,16 @@ All commands have full Tab-completion
 
 ## Clear Command
 
-### **WARNING, THIS COMMAND'S INFORMATION IS OUTDATED**
+Required permission node: `varlight.admin.modify`
 
-~~Required Permission Node: `varlight.admin.clear`~~
+The `/varlight clear` command allows you to remove all custom light sources in a specified area. 
+Because removing custom light sources is a destructive operation, you will be prompted to confirm the deletion.
 
-~~The `/varlight clear` command allows you to clear all custom light sources in a specified [Chunk](https://minecraft.gamepedia.com/Chunk) or [Region](https://minecraft.gamepedia.com/Region_file_format).  
-You can calculate the Chunk or Region coordinates of a Block using [Dinnerbone's Coordinate Tools](https://dinnerbone.com/minecraft/tools/coordinates/).~~
-
-~~Because Removing Custom Light sources is a destructive Operation, you will be prompted to confirm the Action.~~
-
-~~### Chunk Mode~~
-
-~~Syntax: `/varlight clear chunk [<chunkX>] <chunkZ>`~~
-
-
-~~Examples:~~
-- ~~`/varlight clear chunk`: Removes all Light sources in your Current Chunk~~
-- ~~`/varlight clear chunk 0 0`: Removes all Light sources in Chunk 0, 0~~
-
-~~### Region Mode~~
-
-~~Syntax: `/varlight clear region [<regionX>] <regionZ>`~~
-
-
-~~Examples:~~
- - ~~`/varlight clear region`: Removes all Light sources in your current Region~~
- - ~~`/varlight clear region -1 0`: Removes all Light sources in Region -1, 0 (Containing all Blocks from -512, 0, 0 to -1, 255, 511)~~
+Syntax:
+ - Explicit mode: `/varlight clear <pos 1> <pos 2>`
+    - Clear custom light sources in an explicitly specified area.
+ - Implicit mode: `/varlight clear` (only when WorldEdit is installed)
+    - Clear custom light sources in you current WorldEdit selection.
 
 ## Debug Command
 
