@@ -1,7 +1,27 @@
-_This page is a Work in Progress (WIP)_
+## Help Command
 
-VarLight has 8 built-in commands, their usage and behaviour is documented here.  
-All commands have full Tab-completion
+Syntax: `/varlight help <sub command>`
+
+The `/varlight help` command can be used to view the Syntax and description of a sub-command in-game.
+
+# Player Commands
+
+These commands provide non-administrative functionality. Give `varlight.player.*` permissions to provide access to these commands.
+
+## Stepsize Command
+
+Required permission node: `varlight.player.stepsize`
+Syntax: `/varlight stepsize [amount]`
+
+When using the Light Update Item, the custom light level of the light source will be adjusted by the value set in this command (default: `1`).
+
+Syntax:
+ - `/varlight stepsize 5`: Set your current stepsize to 5
+ - `/varlight stepsize`: Read out your current stepsize
+
+# Admin Commands
+
+These commands can be used to modify custom light sources in the worlds they are used in. Give `varlight.admin.*` permissions to provide access to these commands.
 
 ## Clear Command
 
@@ -46,7 +66,7 @@ Examples:
 
 ## Fill command
 
-Required Permission Node: `varlight.admin.fill`  
+Required Permission Node: `varlight.admin.modify`  
 
 The `/varlight fill` command allows you to fill areas with custom Light sources.
 
@@ -80,20 +100,38 @@ You can specify include and exclude filters to the fill command.
 
 ## Give Command
 
-(WIP)
+Required permission node: `varlight.admin.give`
 
-## Help Command
+Syntax: `/varlight give <target> <block> <light level> [amount]`
 
-(WIP)
+The `/varlight give` command functions much like the vanilla `/give` command, except it can only be used on blocks and will give the target player "glowing" blocks. When placed, these blocks will automatically be turned into a custom light source.
 
 ## Save Command
 
-(WIP)
+Required permission node: `varlight.admin.save`
 
-## Stepsize Command
+Syntax: `/varlight save [all|<world name>]`
 
-(WIP)
+The `/varlight save` command can be used to immediately save all custom light sources in your current world, a specified world or all worlds.
+
+Examples:
+ - `/varlight save`: Saves all custom light sources in your current world.
+ - `/varlight save world`: Saves all custom light sources in world 'world'.
+ - `/varlight save all`: Saves all custom light sources in all worlds where VarLight is active.
 
 ## Update Command
 
-(WIP)
+Required permission node: `varlight.admin.modify.single`
+
+Syntax: `/varlight update <position> <light level> [world]`
+
+The `/varlight update` command may be used to update the custom light level of a single block.
+
+## Config command
+
+Required permission node: `varlight.admin.config`
+
+Syntax: `/varlight config reload|<key> ...`
+
+The `/varlight config` command allows you to read out and modify most VarLight configuration entries.
+Refer to the [VarLight configuration Wiki](https://github.com/flori-schwa/VarLight/wiki/VarLight-Configuration-File) for more information about each configuration key.
