@@ -1,5 +1,3 @@
-**Note: This guide is only applicable on VarLight version 1.11 or newer**
-
 ## Light Update Item (LUI)
 
 Configuration Key: `lui`
@@ -10,7 +8,7 @@ Default value: `glowstone_dust`
 
 Description: Allows you to customize which Item should be used to update Custom Light sources
 
-## Consume LUI (Added in VarLight 1.12.4)
+## Consume LUI
 
 Configuration Key: `consume-lui`
 
@@ -60,16 +58,6 @@ Description: Allows you to control in which worlds VarLight will be enabled. The
 - Take a list of all Worlds.
 - If the whitelist is not empty, only keep the worlds on the whitelist.
 - Remove all worlds in the blacklist from the list.
-
-## NLS Deflated
-
-Configuration Key: `nls-deflated`
-
-Accepts: Boolean value (`true` or `false`)
-
-Default Value: `true`
-
-Description: The Plugin uses a File format I named "NLS" to store Custom Light sources in a Nibble-Array (Similar to Mojang). If enabled, those Files will be compressed using GZIP to save storage space. Only useful for debugging.
 
 ## Stepsize Gamemodes
 
@@ -126,5 +114,26 @@ Accepts: Boolean value (`true` or `false`)
 
 Description: If set to true, more blocks will be allowed to be turned into Custom Light sources. Most of those Blocks are containers, that require you to shift-click with your LUI in order to modify Light values instead of opening the container. The name "experimental" is unfitting and will be renamed in the future.
 
+## Max Bulk Task Chunks
 
+Configuration Key: `bulk.max-chunks`
 
+Default value: `25`
+
+Description: Allows you to specify the maximum amount of chunks that can be affected by a single `/varlight fill` or `/varlight clear` operation. A value less than or equal to 0 will default to `1`.
+
+# Debug Config Settings
+
+Configuration Entries in this Section should rarely be used and will likely be removed. (You can consider these deprecated)
+
+## NLS Deflated
+
+Configuration Key: `nls-deflated`
+
+Accepts: Boolean value (`true` or `false`)
+
+Default Value: `true`
+
+Description: The Plugin uses a File format I named "NLS" to store Custom Light sources in a Nibble-Array (Similar to Mojang). If enabled, those Files will be compressed using GZIP to save storage space. Only useful for debugging.
+
+Deprecation Reason: No reason to not store this data compressed. If you want to HexEdit NLS Files (for whatever reason), 7-Zip can be used to de-compress the file.
